@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Ink Tattoos — Premium Custom Tattoo Studio</title>
+  <meta name="description" content="My Ink Tattoos — Custom tattoo artistry in every style. Book your consultation today and wear your story forever." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🖋</text></svg>" />
+</head>
+<body>
+
+  <!-- ══════════════ NAVBAR ══════════════ -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">
+      <span class="wordmark">MY INK TATTOOS</span>
+      <span class="script-sub">Est. 2015</span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#services" class="active">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#artists">Artists</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <a href="booking.html" class="btn btn-primary nav-cta">
+      ✦ Book Now
+    </a>
+
+    <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="nav-drawer" id="navDrawer">
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <div class="drawer-panel">
+      <button class="drawer-close" id="drawerClose">✕</button>
+      <ul class="drawer-nav">
+        <li><a href="#services" class="drawer-link">Services</a></li>
+        <li><a href="#gallery" class="drawer-link">Gallery</a></li>
+        <li><a href="#artists" class="drawer-link">Artists</a></li>
+        <li><a href="#faq" class="drawer-link">FAQ</a></li>
+        <li><a href="#contact" class="drawer-link">Contact</a></li>
+      </ul>
+      <div class="drawer-cta" style="margin-top:2rem;">
+        <a href="booking.html" class="btn btn-primary" style="width:100%;justify-content:center;">✦ Book Now</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ HERO ══════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+
+    <div class="hero-content fade-in">
+      <div class="hero-eyebrow">
+        <span>Premium Tattoo Studio</span>
+      </div>
+
+      <h1 class="hero-title">
+        MY INK
+        <span class="line2">Tattoos</span>
+      </h1>
+
+      <p class="hero-sub">
+        Where skin becomes canvas. Every line tells your story — crafted with
+        precision, passion, and permanent artistry.
+      </p>
+
+      <div class="hero-actions">
+        <a href="booking.html" class="btn btn-primary">✦ Book Now</a>
+        <a href="#gallery" class="btn btn-ghost">View Gallery</a>
+      </div>
+    </div>
+
+    <div class="hero-badge">
+      <span class="badge-num">10+</span>
+      <span class="badge-text">Years of<br>Artistry</span>
+    </div>
+
+    <a href="#stats" class="hero-scroll" id="scrollHint">
+      <div class="mouse"></div>
+      <span>Scroll</span>
+    </a>
+  </section>
+
+  <!-- ══════════════ STATS ══════════════ -->
+  <div class="stats-bar" id="stats">
+    <div class="container">
+      <div class="stat-item fade-in">
+        <span class="num" data-count="3000">0</span>
+        <span class="label">Tattoos Done</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat-item fade-in fade-in-delay-1">
+        <span class="num" data-count="8">0</span>
+        <span class="label">Award-Winning Artists</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat-item fade-in fade-in-delay-2">
+        <span class="num" data-count="10">0</span>
+        <span class="label">Years in Business</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat-item fade-in fade-in-delay-3">
+        <span class="num" data-count="99">0</span>
+        <span class="label">% Satisfied Clients</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════ SERVICES ══════════════ -->
+  <section class="services" id="services">
+    <div class="container">
+      <span class="section-tag fade-in">What We Offer</span>
+      <h2 class="section-title fade-in">Our Services</h2>
+      <div class="divider fade-in"></div>
+      <p class="muted fade-in" style="max-width:540px;margin:0 auto 0;">
+        From delicate fine-line work to bold traditional pieces — our artists
+        bring every vision to life with skill and care.
+      </p>
+
+      <div class="services-grid">
+        <div class="service-card fade-in">
+          <span class="service-icon">🖊</span>
+          <h3>Custom Design</h3>
+          <p>Collaborate with our artists to create a one-of-a-kind piece tailored to your vision, placement, and style.</p>
+          <span class="service-price">From $150</span>
+        </div>
+        <div class="service-card fade-in fade-in-delay-1">
+          <span class="service-icon">🌸</span>
+          <h3>Fine Line & Minimalist</h3>
+          <p>Delicate, precise linework for understated elegance. Perfect for small-to-medium placements.</p>
+          <span class="service-price">From $120</span>
+        </div>
+        <div class="service-card fade-in fade-in-delay-2">
+          <span class="service-icon">🔱</span>
+          <h3>Traditional & Neo-Trad</h3>
+          <p>Bold outlines and vibrant color palettes rooted in classic American tradition, with a modern twist.</p>
+          <span class="service-price">From $180</span>
+        </div>
+        <div class="service-card fade-in fade-in-delay-3">
+          <span class="service-icon">🌑</span>
+          <h3>Blackwork & Geometric</h3>
+          <p>Striking contrast and intricate patterns — from tribal-inspired work to sacred geometry.</p>
+          <span class="service-price">From $160</span>
+        </div>
+        <div class="service-card fade-in">
+          <span class="service-icon">🎨</span>
+          <h3>Watercolor & Realism</h3>
+          <p>Photorealistic portraits and painterly watercolor effects that push the limits of skin art.</p>
+          <span class="service-price">From $220</span>
+        </div>
+        <div class="service-card fade-in fade-in-delay-1">
+          <span class="service-icon">✨</span>
+          <h3>Cover-Ups & Reworks</h3>
+          <p>Breathe new life into old tattoos. Our specialists turn regrets into masterpieces.</p>
+          <span class="service-price">Consultation req.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ GALLERY ══════════════ -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <span class="section-tag fade-in">Our Work</span>
+      <h2 class="section-title fade-in">The Gallery</h2>
+      <div class="divider fade-in"></div>
+      <p class="muted fade-in" style="max-width:500px;margin:0 auto;">
+        A glimpse into the artistry that leaves our studio — and stays with you forever.
+      </p>
+
+      <div class="gallery-grid">
+        <div class="gallery-item fade-in">
+          <div class="gallery-placeholder">
+            <span class="icon">🌿</span>
+            <span>Botanical Sleeve</span>
+          </div>
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item fade-in fade-in-delay-1">
+          <div class="gallery-placeholder">
+            <span class="icon">🐺</span>
+            <span>Wolf Realism</span>
+          </div>
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item fade-in fade-in-delay-2">
+          <div class="gallery-placeholder">
+            <span class="icon">🔱</span>
+            <span>Geometric Mandala</span>
+          </div>
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item fade-in fade-in-delay-1">
+          <div class="gallery-placeholder">
+            <span class="icon">🌊</span>
+            <span>Japanese Wave</span>
+          </div>
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+        <div class="gallery-item fade-in fade-in-delay-2">
+          <div class="gallery-placeholder">
+            <span class="icon">🌸</span>
+            <span>Fine Line Floral</span>
+          </div>
+          <div class="gallery-overlay"><span>View</span></div>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:2.5rem;">
+        <a href="#contact" class="btn btn-outline fade-in">See Full Portfolio →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ ARTISTS ══════════════ -->
+  <section class="artists" id="artists">
+    <div class="container">
+      <span class="section-tag fade-in">The Team</span>
+      <h2 class="section-title fade-in">Meet Your Artists</h2>
+      <div class="divider fade-in"></div>
+
+      <div class="artists-grid">
+        <div class="artist-card fade-in">
+          <div class="artist-photo">🎨</div>
+          <div class="artist-info">
+            <h3>Marcus Reyes</h3>
+            <div class="specialty">Realism · Portraiture</div>
+            <p>With 12 years of experience, Marcus specializes in hyper-realistic portraits that capture emotion and depth.</p>
+            <div class="artist-social">
+              <a href="#" title="Instagram">ig</a>
+              <a href="#" title="Portfolio">✦</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="artist-card fade-in fade-in-delay-1">
+          <div class="artist-photo">🌸</div>
+          <div class="artist-info">
+            <h3>Yuki Tanaka</h3>
+            <div class="specialty">Fine Line · Watercolor</div>
+            <p>Yuki's delicate fine-line work and ethereal watercolor blends have earned an international following.</p>
+            <div class="artist-social">
+              <a href="#" title="Instagram">ig</a>
+              <a href="#" title="Portfolio">✦</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="artist-card fade-in fade-in-delay-2">
+          <div class="artist-photo">🔱</div>
+          <div class="artist-info">
+            <h3>Dex Monroe</h3>
+            <div class="specialty">Blackwork · Geometric</div>
+            <p>Dex turns skin into architecture — his geometric and tribal designs are bold statements of identity.</p>
+            <div class="artist-social">
+              <a href="#" title="Instagram">ig</a>
+              <a href="#" title="Portfolio">✦</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="artist-card fade-in fade-in-delay-3">
+          <div class="artist-photo">🌊</div>
+          <div class="artist-info">
+            <h3>Sofia Vega</h3>
+            <div class="specialty">Japanese · Traditional</div>
+            <p>Inspired by Irezumi tradition, Sofia creates narrative sleeve-work and bold color compositions.</p>
+            <div class="artist-social">
+              <a href="#" title="Instagram">ig</a>
+              <a href="#" title="Portfolio">✦</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ CTA BANNER ══════════════ -->
+  <section class="cta-banner" id="cta">
+    <div class="container">
+      <span class="section-tag fade-in">Ready?</span>
+      <h2 class="fade-in">
+        Wear Your Story
+        <span class="script">Forever.</span>
+      </h2>
+      <p class="fade-in">
+        Your vision, our artistry. Book a free consultation and let's create
+        something that lasts a lifetime.
+      </p>
+      <div class="fade-in" style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+        <a href="booking.html" class="btn btn-primary" style="font-size:.95rem;padding:1rem 2.8rem;">
+          ✦ Book Now — It's Free to Consult
+        </a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ TESTIMONIALS ══════════════ -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <span class="section-tag fade-in">Client Stories</span>
+      <h2 class="section-title fade-in">What People Say</h2>
+      <div class="divider fade-in"></div>
+
+      <div class="testimonials-track">
+        <div class="testimonial-card fade-in">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            "Marcus absolutely nailed the portrait of my grandmother. The detail, the shading —
+            it looks like a photograph. I cried when I saw the finished piece."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">👤</div>
+            <div>
+              <div class="author-name">Jamie L.</div>
+              <div class="author-tag">Portrait Tattoo</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-in fade-in-delay-1">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            "Yuki's fine-line floral sleeve is breathtaking. Three sessions and she remembered
+            every tiny detail we discussed. Truly a gifted artist."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">👤</div>
+            <div>
+              <div class="author-name">Priya M.</div>
+              <div class="author-tag">Fine Line Sleeve</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-in fade-in-delay-2">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            "The studio is spotless, professional, and welcoming. Dex covered up an old tattoo
+            I'd been embarrassed by for years — now it's my favourite thing about myself."
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">👤</div>
+            <div>
+              <div class="author-name">Tyler B.</div>
+              <div class="author-tag">Cover-Up Work</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ FAQ ══════════════ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="faq-header">
+        <span class="section-tag fade-in">Got Questions?</span>
+        <h2 class="section-title fade-in">Frequently Asked</h2>
+        <div class="divider fade-in"></div>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item fade-in">
+          <button class="faq-question">
+            How do I book an appointment?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Use our online booking system by clicking "Book Now" — choose your style, preferred artist, date, and time. We'll confirm within 24 hours. Consultations are always free.</p>
+          </div>
+        </div>
+
+        <div class="faq-item fade-in fade-in-delay-1">
+          <button class="faq-question">
+            Is a deposit required?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, a non-refundable deposit of $50–$100 (depending on size) is required to secure your appointment. This goes toward the final cost of your tattoo.</p>
+          </div>
+        </div>
+
+        <div class="faq-item fade-in fade-in-delay-2">
+          <button class="faq-question">
+            How do I prepare for my session?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Eat a good meal 1–2 hours before your session, stay hydrated, wear clothing that allows easy access to the tattoo area, and avoid alcohol for 24 hours prior. Get a good night's sleep!</p>
+          </div>
+        </div>
+
+        <div class="faq-item fade-in fade-in-delay-3">
+          <button class="faq-question">
+            How much does a tattoo cost?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Pricing varies by size, complexity, placement, and artist. Small tattoos start at $120; large pieces and sleeves are priced by hourly rate ($180–$250/hr). We'll give you an accurate quote during your free consultation.</p>
+          </div>
+        </div>
+
+        <div class="faq-item fade-in">
+          <button class="faq-question">
+            What aftercare should I follow?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>We provide a full aftercare guide with every tattoo. The basics: keep it clean, apply a thin layer of fragrance-free moisturiser, avoid direct sunlight and soaking in water for 2–4 weeks, and don't pick or scratch!</p>
+          </div>
+        </div>
+
+        <div class="faq-item fade-in fade-in-delay-1">
+          <button class="faq-question">
+            Do you do walk-ins?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>We accept walk-ins when artist schedules allow, usually on Tuesday and Wednesday afternoons. However, for custom work or large pieces, an appointment is strongly recommended so we can dedicate proper time and planning to your design.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ CONTACT ══════════════ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info fade-in">
+          <span class="section-tag">Find Us</span>
+          <h2 class="section-title">Get in Touch</h2>
+          <div class="divider" style="margin:0 0 1.5rem;"></div>
+          <p>Have a question, or want to start planning your piece? Drop us a message or come visit us in studio.</p>
+
+          <div class="contact-detail">
+            <div class="detail-icon">📍</div>
+            <div>
+              <div class="detail-label">Address</div>
+              <div class="detail-value">247 Inkwell Lane, Studio 3<br>Brooklyn, NY 11201</div>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="detail-icon">📞</div>
+            <div>
+              <div class="detail-label">Phone</div>
+              <div class="detail-value">(718) 555-0194</div>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="detail-icon">✉️</div>
+            <div>
+              <div class="detail-label">Email</div>
+              <div class="detail-value">hello@myinktattoos.com</div>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="detail-icon">🕐</div>
+            <div>
+              <div class="detail-label">Hours</div>
+              <div class="detail-value">Mon–Sat: 11am – 8pm<br>Sunday: By appointment</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form fade-in fade-in-delay-1">
+          <h3>Send a Message</h3>
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cName">Full Name</label>
+                <input type="text" id="cName" placeholder="Jane Doe" required />
+              </div>
+              <div class="form-group">
+                <label for="cEmail">Email</label>
+                <input type="email" id="cEmail" placeholder="jane@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cSubject">Subject</label>
+              <select id="cSubject">
+                <option value="">Select a topic…</option>
+                <option>General Inquiry</option>
+                <option>Booking Question</option>
+                <option>Custom Design</option>
+                <option>Pricing</option>
+                <option>Cover-Up</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="cMsg">Message</label>
+              <textarea id="cMsg" placeholder="Tell us about your idea…" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+              Send Message →
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <div class="wordmark gold">MY INK TATTOOS</div>
+          <div class="tagline">Wear your story forever · Est. 2015</div>
+        </div>
+
+        <ul class="footer-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#artists">Artists</a></li>
+          <li><a href="booking.html">Book Now</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="footer-social">
+          <a href="#" title="Instagram">IG</a>
+          <a href="#" title="TikTok">TK</a>
+          <a href="#" title="Facebook">FB</a>
+          <a href="#" title="Pinterest">PT</a>
+        </div>
+      </div>
+
+      <p class="footer-bottom">
+        © 2025 My Ink Tattoos. All rights reserved. &nbsp;|&nbsp;
+        <a href="#" style="color:var(--muted);transition:color .3s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--muted)'">Privacy Policy</a>
+        &nbsp;|&nbsp;
+        <a href="#" style="color:var(--muted);transition:color .3s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--muted)'">Terms</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast">
+    <span class="t-icon">✓</span>
+    <span id="toastMsg">Message sent!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
